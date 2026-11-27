@@ -1,19 +1,16 @@
-Dymola 2026x Refresh 1
-2026-04-17
+Dymola 2027x
+2026-11-27
 
-We are pleased to announce that Dymola 2026x Refresh 1 was released on Friday, 17 April 2026. Summary of key features:
+We are delighted to announce that Dymola 2027x was released on November 27, 2026.
 
-Model development
-- Icons in the variable browser. Makes browsing of the simulation result easier.
-- LEO virtual companion (AI) for model development and analysis, requires integration with 3DEXPERIENCE (Beta).
+Model development and Simulation
+- Enhanced simulation summary report
+- FMI enhancements – including support for FMI-LS-DAE
 
-Simulation
-- Integrated calibration of model parameters (new user interface).
-- Parameter sweep with grouping.
-- Dynamic optimization of FMUs using e.g. CasADi (Beta).
+Model experimentation
+- Uncertainty Quantification and credibility using SSP layered standard
 
 Other
-- Library improvements.
-- Integrated eFMI production code generation. Code generation on cloud not needed.
-- Upgraded FLEXnet license server with recent security patches.
-
+- Library enhancements - including new Redox Flow Battery Library
+- eFMI support for STM32 / Arm Cortex-M micro-controller eco-system
+- Support for Modelica Language Specification version 3.7
